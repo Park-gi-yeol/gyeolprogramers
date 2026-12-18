@@ -1,16 +1,18 @@
 class Solution {
     public int solution(int[] num_list) {
-        int answer = 0;
-        String a = "";
-		String b = "";
-		for(int i = 0; i < num_list.length; i++) {
-			if(num_list[i] % 2 == 0) {
-				b += String.valueOf(num_list[i]);
-			} else {
-				a += String.valueOf(num_list[i]);
-			}
-		}
-				answer = (Integer.valueOf(a) + Integer.valueOf(b));
+        String x = "";
+        String y = "";
+
+
+        for(int a : num_list) {
+            if(a % 2 == 0) {
+                x += String.valueOf(a);
+            } else {
+                y += String.valueOf(a);
+            }
+        }
+        
+        int answer = Math.addExact(Integer.valueOf(x),Integer.valueOf(y));
         return answer;
     }
 }
