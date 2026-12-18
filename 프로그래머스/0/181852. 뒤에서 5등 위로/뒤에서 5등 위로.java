@@ -1,16 +1,8 @@
-import java.util.ArrayList;
 import java.util.Arrays;
 class Solution {
     public int[] solution(int[] num_list) {
-        int[] answer = new int[num_list.length - 5];
-		Arrays.sort(num_list);
-		
-		int j = 5;
-		for (int i = 0; i < answer.length; i++) {
-			answer[i] = num_list[j];
-			j++;
-			System.out.println(answer[i]);
-		}
+        Arrays.sort(num_list);
+        int[] answer = Arrays.copyOfRange(num_list,5,num_list.length);
         return answer;
     }
 }
